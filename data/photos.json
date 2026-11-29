@@ -21,8 +21,11 @@
     "tall": true
   },
   {
-    "title": "[Tên ảnh 3]",
-    "category": "chan-dung",
+    "images": [
+      "/images/IMG_6233.jpg"
+    ],
+    "title": "[SG chiều muộn]",
+    "category": "duong-pho",
     "exif": "[Máy ảnh] · [Ống kính] · f/1.8 · 1/200s · ISO 400",
     "tall": true
   },
