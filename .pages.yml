@@ -209,6 +209,10 @@ content:
                     - value: thuc-te
                       label: Dự án thực tế
               - { name: title, label: Tên dự án, type: string }
+              - name: images
+                label: Hình ảnh dự án (chọn được nhiều ảnh, ảnh đầu làm ảnh đại diện)
+                type: image
+                list: true
               - { name: year, label: Năm, type: string }
               - { name: context, label: Bối cảnh / Địa điểm, type: text }
               - { name: role, label: Vai trò, type: text }
