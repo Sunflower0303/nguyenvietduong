@@ -54,32 +54,37 @@
       {
         "group": "[Nhóm kỹ năng chuyên môn]",
         "items": [
-          "[Kỹ năng]",
-          "[Kỹ năng]",
-          "[Kỹ năng]"
+          "[Research and Development]",
+          "[Firmware C/C++ Python C#]",
+          "[Design Schematic and Layout PCB]",
+          "[Design architect and System overview]",
+          "[Automation testing and debuging]",
+          "[MCU ST/NPX/NORDIC/ESP32/LORA/WIFI/RASPBERRY..]"
         ]
       },
       {
         "group": "[Công cụ / phần mềm]",
         "items": [
-          "[Công cụ]",
-          "[Công cụ]",
-          "[Công cụ]"
+          "[C/C++/C#/Python]",
+          "[Opensource]",
+          "[STM32IDE, CUBE/KEILC/IAR...]",
+          "[Altium/KidCard/Easyedy]"
         ]
       },
       {
         "group": "Kỹ năng mềm",
         "items": [
-          "[Quản lý dự án]",
-          "[Làm việc nhóm]",
-          "[Thuyết trình]"
+          "[Quản lý dự án, Quản lý thời gia]",
+          "[Làm việc nhóm, Làm việc liên bộ phận]",
+          "[Trình bày, làm rõ vấn đề]",
+          "[Xử lý tình huống và ra quyết đinh]"
         ]
       },
       {
         "group": "Ngoại ngữ & chứng chỉ",
         "items": [
-          "[Tiếng Anh — trình độ]",
-          "[Chứng chỉ]"
+          "[Tiếng Anh — B2]",
+          "[Tiếng Trung -Sơ cấp]"
         ]
       }
     ],
