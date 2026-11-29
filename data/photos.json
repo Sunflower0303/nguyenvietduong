@@ -46,7 +46,10 @@
     "tall": false
   },
   {
-    "title": "[Tên ảnh 6]",
+    "images": [
+      "/images/20260117_090001.jpg"
+    ],
+    "title": "[Phim trường q9]",
     "category": "phong-canh",
     "exif": "[Máy ảnh] · [Ống kính] · f/5.6 · 1/320s · ISO 100",
     "tall": false
