@@ -59,7 +59,8 @@
           "[Design Schematic and Layout PCB]",
           "[Design architect and System overview]",
           "[Automation testing and debuging]",
-          "[MCU ST/NPX/NORDIC/ESP32/LORA/WIFI/RASPBERRY..]"
+          "[MCU ST/NPX/NORDIC/ESP32/RASPBERRY...]",
+          "[I2C/CAN/WIFI/LORA/ZIGBEE/SPI/UART....]"
         ]
       },
       {
