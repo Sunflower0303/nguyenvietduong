@@ -30,8 +30,11 @@
     "tall": true
   },
   {
-    "title": "[Tên ảnh 4]",
-    "category": "phong-canh",
+    "images": [
+      "/images/73b37a717bf8fba6a2e9.jpg"
+    ],
+    "title": "[Shop máy film ngèo]",
+    "category": "chan-dung",
     "exif": "[Máy ảnh] · [Ống kính] · f/11 · 1/125s · ISO 100",
     "tall": false
   },
