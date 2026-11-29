@@ -50,7 +50,6 @@
     ]
   },
   "expertise": {
-    "summary": "[Một câu tóm tắt lĩnh vực chuyên môn và thế mạnh của bạn.]",
     "skills": [
       {
         "group": "[Nhóm kỹ năng chuyên môn]",
@@ -86,15 +85,15 @@
     ],
     "projects": [
       {
-        "type": "chuyen-mon",
-        "title": "[Tên dự án chuyên môn 1]",
-        "year": "[Năm]",
-        "context": "[Vấn đề cần giải quyết, đơn vị chủ trì / khách hàng.]",
-        "role": "[Vị trí của bạn và phần việc chính.]",
-        "result": "[Kết quả cụ thể, số liệu nếu có.]",
+        "type": "thuc-te",
+        "title": "[Hệ Thống Giám sát xử lý nước thải khu công nghiệp Thành Thành Công - Tây Ninh]",
+        "year": "[2019]",
+        "context": "Đáp ứng yêu cầu của Doanh việc về việc đấu nối dữ liệu môi trường sau khi xử lý về sở Tài Nguyên môi trường Tỉnh Tây Ninh",
+        "role": "Team leader Quản lý tổng thể dự án, tiến độ, vướng mắc kỹ thuật, yêu cầu phát sinh\nKỹ sư lập trình nhúng: Xử lý những vấn đề về dữ liệu, tính năng, của các thiết bị IOT/Công nghiệp\n",
+        "result": "Hoàn thành dự án, bàn giao đúng tiến độ 2020",
         "tags": [
           "[Công cụ]",
-          "[Kỹ năng]"
+          "Kỹ năng quản lý, lãnh đạo"
         ]
       },
       {
