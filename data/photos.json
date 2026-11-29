@@ -37,8 +37,11 @@
     "tall": false
   },
   {
-    "title": "[Tên ảnh 5]",
-    "category": "duong-pho",
+    "images": [
+      "/images/IMG_4847.jpg"
+    ],
+    "title": "[Cảnh đêm Vũng Tàu]",
+    "category": "phong-canh",
     "exif": "[Máy ảnh] · [Ống kính] · f/4 · 1/1000s · ISO 200",
     "tall": false
   },
