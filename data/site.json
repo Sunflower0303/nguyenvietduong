@@ -10,8 +10,8 @@
     "intro": "[Hai, ba câu giới thiệu bản thân và công việc hiện tại.]",
     "work": [
       {
-        "title": "[Vị trí] · [Đơn vị]",
-        "time": "[Năm] — nay"
+        "title": "[Seninor Software] · [OMC Global]",
+        "time": "[2023] — nay"
       },
       {
         "title": "[Vị trí] · [Đơn vị]",
@@ -20,18 +20,18 @@
     ],
     "education": [
       {
-        "title": "[Bằng cấp] · [Trường]",
-        "time": "[Năm] — [Năm]"
+        "title": "[Kỹ sư điện tử] · [Học viện Công nghệ Bưu chính Viễn Thông HCM]",
+        "time": "[2013] — [2018]"
       },
       {
-        "title": "[Chứng chỉ / khóa học]",
-        "time": "[Năm]"
+        "title": "[Thạc sĩ KTMT] · [Đại học Công nghệ Thông tin TPHCM]",
+        "time": "[2026]"
       }
     ],
     "research": [
       {
-        "title": "[Tên đề tài]",
-        "time": "[Cấp đề tài / tạp chí] · [Năm]"
+        "title": "[Thiết kế hệ thống tưới cây tư động]",
+        "time": "[Cấp học viện · [2016]"
       },
       {
         "title": "[Tên đề tài]",
