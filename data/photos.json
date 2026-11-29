@@ -1,44 +1,44 @@
 [
   {
-    "title": "[Tên ảnh 1]",
-    "category": "phong-canh",
-    "exif": "[Máy ảnh] · [Ống kính] · f/8 · 1/250s · ISO 100",
-    "tall": true,
-    "images": []
+    "images": [
+      "/images/c290e4895e07de598716.jpg",
+      "/images/8a5191952a1baa45f30a.jpg",
+      "/images/55601c1ea69026ce7f81.jpg",
+      "/images/b303da4c60c2e09cb9d3.jpg"
+    ],
+    "title": "Cún",
+    "category": "chan-dung",
+    "exif": "[Canon 7D] · 50 · f1.8 · 1/250s · ISO 100",
+    "tall": true
   },
   {
     "title": "[Tên ảnh 2]",
     "category": "duong-pho",
     "exif": "[Máy ảnh] · [Ống kính] · f/2.8 · 1/500s · ISO 200",
-    "tall": false,
-    "images": []
+    "tall": false
   },
   {
     "title": "[Tên ảnh 3]",
     "category": "chan-dung",
     "exif": "[Máy ảnh] · [Ống kính] · f/1.8 · 1/200s · ISO 400",
-    "tall": true,
-    "images": []
+    "tall": true
   },
   {
     "title": "[Tên ảnh 4]",
     "category": "phong-canh",
     "exif": "[Máy ảnh] · [Ống kính] · f/11 · 1/125s · ISO 100",
-    "tall": false,
-    "images": []
+    "tall": false
   },
   {
     "title": "[Tên ảnh 5]",
     "category": "duong-pho",
     "exif": "[Máy ảnh] · [Ống kính] · f/4 · 1/1000s · ISO 200",
-    "tall": false,
-    "images": []
+    "tall": false
   },
   {
     "title": "[Tên ảnh 6]",
     "category": "phong-canh",
     "exif": "[Máy ảnh] · [Ống kính] · f/5.6 · 1/320s · ISO 100",
-    "tall": false,
-    "images": []
+    "tall": false
   }
 ]
