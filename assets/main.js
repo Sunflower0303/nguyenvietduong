@@ -206,9 +206,17 @@
       '<div class="skill-group"><h4>' + esc(g.group) + '</h4><ul class="tags">' +
         (g.items || []).map((s) => '<li>' + esc(s) + '</li>').join('') +
       '</ul></div>').join('');
-    $('projects').innerHTML = (ex.projects || []).map((p) => {
+    const projects = ex.projects || [];
+    $('projects').innerHTML = projects.map((p, i) => {
       const place = p.type === 'thuc-te';
+      const imgs = toList(p.images || p.image);
       return '<article class="project" data-type="' + esc(p.type) + '">' +
+        (imgs.length
+          ? '<button type="button" class="project-cover" data-i="' + i + '" aria-label="Xem ảnh dự án ' + esc(p.title) + '">' +
+              imgOr(imgs[0], '', p.title) +
+              (imgs.length > 1 ? '<span class="badge">' + imgs.length + ' ảnh</span>' : '') +
+            '</button>'
+          : '') +
         '<p class="kind">' + esc(TYPE[p.type] || '') + (p.year ? ' · ' + esc(p.year) : '') + '</p>' +
         '<h3>' + esc(p.title) + '</h3>' +
         '<dl>' +
@@ -219,6 +227,12 @@
         '<ul class="tags small">' + (p.tags || []).map((t) => '<li>' + esc(t) + '</li>').join('') + '</ul>' +
       '</article>';
     }).join('');
+    $('projects').addEventListener('click', (e) => {
+      const b = e.target.closest('.project-cover');
+      if (!b) return;
+      const p = projects[+b.dataset.i];
+      openLightbox(toList(p.images || p.image).map((img) => ({ image: img, title: p.title })), 0);
+    });
     setupFilter('.pchip', 'pfilter', '#projects .project', 'type');
 
     const list = visiblePosts(posts).slice(0, 3);
