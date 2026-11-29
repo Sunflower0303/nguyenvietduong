@@ -97,7 +97,7 @@
         "year": "[2019]",
         "context": "Đáp ứng yêu cầu của Doanh việc về việc đấu nối dữ liệu môi trường sau khi xử lý về sở Tài Nguyên môi trường Tỉnh Tây Ninh",
         "role": "Team leader Quản lý tổng thể dự án, tiến độ, vướng mắc kỹ thuật, yêu cầu phát sinh\nKỹ sư lập trình nhúng: Xử lý những vấn đề về dữ liệu, tính năng, của các thiết bị IOT/Công nghiệp \n",
-        "result": "Hoàn thành dự án, bàn giao đúng tiến độ 2020",
+        "result": "Hoàn thành dự án, bàn giao đúng tiến độ 2019",
         "tags": [
           "Kỹ năng chuyên môn, lập trình nhúng, vi xử lý, điện tử",
           "Kỹ năng quản lý, lãnh đạo",
@@ -108,13 +108,25 @@
       },
       {
         "type": "chuyen-mon",
-        "title": "[Tên dự án chuyên môn 2]",
-        "year": "[Năm]",
-        "context": "[Vấn đề cần giải quyết.]",
-        "role": "[Vai trò của bạn.]",
-        "result": "[Kết quả.]",
+        "title": "Emoji play",
+        "images": [
+          "/images/IMG_20191104_1205120.jpg",
+          "/images/IMG_20191005_1608227.jpg",
+          "/images/IMG_20191002_1851335.jpg",
+          "/images/IMG_20191103_1655127.jpg",
+          "/images/IMG_20191106_1455222.jpg",
+          "/images/IMG_20191109_1146181.jpg",
+          "/images/IMG_20191104_0650168.jpg"
+        ],
+        "year": "[2020]",
+        "context": "Đèn hiển thị cảm xúc Emoji Play\nPhụ kiện dành cho xe oto\n",
+        "role": "Trưởng nhóm điện tử\nLập trình firmware\nReview schematic và layout PCB\nChuyển giao sản xuất và thương mại",
+        "result": "Đã hoàn thành chuyển giao thiết kế sang sản xuất và thương mại",
         "tags": [
-          "[Công cụ]"
+          "Kỹ năng chuyên môn lập trình nhúng",
+          "Kỹ năng thiết kế layout mạch ",
+          "Kỹ năng quản lý dự án",
+          "Kỹ năng làm việc nhóm, làm việc với các bộ phận"
         ]
       },
       {
