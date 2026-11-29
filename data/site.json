@@ -152,21 +152,10 @@
           "Kỹ năng quản lý lãnh đạo giải quyết vấn đề và ra quyết định",
           "Kỹ năng làm việc liên bộ phận, làm việc với khách hàng"
         ]
-      },
-      {
-        "type": "thuc-te",
-        "title": "[Tên dự án thực tế 2]",
-        "year": "[Năm]",
-        "context": "[Nơi triển khai.]",
-        "role": "[Bạn đã trực tiếp làm gì.]",
-        "result": "[Sản phẩm / tác động thực tế.]",
-        "tags": [
-          "[Kỹ năng]"
-        ]
       }
     ]
   },
   "contact": {
-    "email": "[email@cua-ban.com]"
+    "email": "[stevennguyen.work@gmail.com]"
   }
 }
