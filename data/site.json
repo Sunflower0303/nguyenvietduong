@@ -118,14 +118,21 @@
         ]
       },
       {
-        "type": "thuc-te",
-        "title": "[Tên dự án thực tế 1]",
-        "year": "[Năm]",
-        "context": "[Nơi triển khai.]",
-        "role": "[Bạn đã trực tiếp làm gì.]",
-        "result": "[Sản phẩm / tác động thực tế.]",
+        "type": "chuyen-mon",
+        "title": "Hệ thống cảnh báo va chạm và quản lý hoạt động của xe nâng",
+        "images": [
+          "/images/c65119bb4332c36c9a23.jpg",
+          "/images/470141044_504446945948533_5077318621253568697_n.jpg",
+          "/images/470201633_506085209118040_6957730747549336383_n.jpg"
+        ],
+        "year": "[Năm 2023]",
+        "context": "Công ty TNHH giải pháp Insitu",
+        "role": "Trưởng nhóm R&D mảng điện tử\nChịu trách nhiệm Firmware, kiểm tra design Hardware\nRelease sản phẩm cuối cùng\nTraining cho khách hàng\n",
+        "result": "Phát triển thành công, đưa vào vận hành 2 bộ sản phẩm chủ lực \n+ Bộ quản lý vận hành và kiểm soát sự cố bằng vân tay\n+ Bộ thiết bị nhận diện, phân tích sự cố va chạm xe nâng\n+ Thiết bị đo khoảng cách, cảnh báo va chạm và vận hành an toàn trong nhà máy",
         "tags": [
-          "[Kỹ năng]"
+          "Kỹ năng nghiên cứu phát triển",
+          "Kỹ năng quản lý lãnh đạo giải quyết vấn đề và ra quyết định",
+          "Kỹ năng làm việc liên bộ phận, làm việc với khách hàng"
         ]
       },
       {
