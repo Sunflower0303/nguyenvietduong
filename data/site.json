@@ -87,6 +87,13 @@
       {
         "type": "thuc-te",
         "title": "[Hệ Thống Giám sát xử lý nước thải khu công nghiệp Thành Thành Công - Tây Ninh]",
+        "images": [
+          "/images/b303da4c60c2e09cb9d3-2.jpg",
+          "/images/IMG_20190118_1633122.jpg",
+          "/images/IMG_20190118_1844369-1.jpg",
+          "/images/IMG_20181101_1625451.jpg",
+          "/images/IMG_20190118_1509033.jpg"
+        ],
         "year": "[2019]",
         "context": "Đáp ứng yêu cầu của Doanh việc về việc đấu nối dữ liệu môi trường sau khi xử lý về sở Tài Nguyên môi trường Tỉnh Tây Ninh",
         "role": "Team leader Quản lý tổng thể dự án, tiến độ, vướng mắc kỹ thuật, yêu cầu phát sinh\nKỹ sư lập trình nhúng: Xử lý những vấn đề về dữ liệu, tính năng, của các thiết bị IOT/Công nghiệp \n",
