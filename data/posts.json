@@ -1,13 +1,12 @@
 [
   {
-    "slug": "bai-viet-mau",
-    "title": "[Tiêu đề bài viết mẫu]",
-    "date": "2026-11-25",
-    "topic": "[Chủ đề]",
-    "cover": "",
+    "title": "QUẢN LÝ THỜI GIAN HIỆU QUẢ – LÀM ĐÚNG VIỆC",
+    "slug": "quan-ly-thoi-gian-hieu-qua",
+    "date": "2026-10-25",
+    "topic": "[Chia sẽ cá nhân]",
+    "cover": "/images/865989514_1093577733574643_1137148944857343879_n.jpg",
     "excerpt": "[Một, hai câu tóm tắt nội dung bài viết, hiện ở danh sách blog.]",
-    "body": "<p>Đây là bài viết mẫu. Vào trang quản trị để sửa hoặc xóa bài này, và thêm bài mới.</p><h2>Một tiêu đề nhỏ</h2><p>Bạn có thể in <strong>đậm</strong>, <em>nghiêng</em>, chèn liên kết, danh sách và ảnh ngay trong trình soạn thảo.</p><ul><li>Ý thứ nhất</li><li>Ý thứ hai</li></ul>",
-    "published": true,
-    "gallery": []
+    "body": "<p><strong>QUẢN LÝ THỜI GIAN HIỆU QUẢ – LÀM ĐÚNG VIỆC</strong></p><p>Dạo gần đây đi học, mình gặp nhiều bạn than bị quá tải vì vừa học vừa làm. Điều đó khiến mình nhớ lại chính mình ngày trước: lúc nào cũng bị deadline dí. Sau này nhìn lại, mình nhận ra thật ra mình không bận đến thế. Mình chỉ mắc một lỗi rất cơ bản: quản lý thời gian kém và có quá nhiều động tác thừa.<br><br>Hệ quả là mình thường xuyên rơi vào trạng thái “<strong><em>bận rộn trong ý nghĩ</em></strong>”: xách máy tính đi chỗ này làm một chút, sang chỗ kia đổi không khí, nhưng sau cả buổi, công việc và mục tiêu gần như chẳng tiến thêm được bao nhiêu.<br><br>Đến nay, mình đã cải thiện được khá nhiều. Thời gian được chia hợp lý cho công việc, học tập, bản thân, gia đình và cả vài dự án nhỏ của riêng mình. Khối lượng việc hiện tại có lẽ gấp đôi, gấp ba so với 3–4 năm trước, vậy mà mình không còn thấy quá tải. Dưới đây là vài nguyên tắc mình tự áp dụng và thấy khá hiệu quả:<br><br>+ Lên lịch theo tầng: năm → quý → tháng → tuần. Với lịch theo ngày, mình luôn sắp xếp những gì cần thiết trước 3 ngày. Hãy luôn chừa một khoảng thời gian trống vừa đủ để sẵn sàng cho việc gấp hoặc những phát sinh bất ngờ.<br><br>+ Làm việc nào dứt điểm việc đó, với hiệu quả cao nhất. Muốn vậy, cần sàng lọc công việc, đánh giá khả năng hoàn thành và xếp chúng vào đúng khung thời gian. Đây có lẽ là bước khó nhất, nhưng cũng quan trọng nhất.<br><br>+ Thường xuyên đánh giá và điều chỉnh lịch trình. Ví dụ, khi lịch đang chạy ổn mà bạn muốn thêm một công việc hay một môn học mới, hãy thử và đánh giá xem sao. Nếu xoay xở được thì quá tuyệt; nếu không, hãy tạm gác lại một việc kém quan trọng hơn để ưu tiên cho việc mới.<br><br>Bài viết này không quảng cáo, cũng không bán hàng. Chỉ là sau một thời gian dài, mình nhận ra sự thay đổi tích cực của bản thân nên muốn chia sẻ lại.<br><br><strong><em>Ảnh trên là mình ngày trước: muốn làm việc là phải có view đẹp, có trà, có hoa, có bánh. Ảnh dưới là bây giờ: ngồi đâu cũng được, ăn uống thế nào cũng xong, miễn là mình có đủ thời gian. </em></strong></p><p></p><p></p>",
+    "published": true
   }
 ]
