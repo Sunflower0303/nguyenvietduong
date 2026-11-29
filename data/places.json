@@ -5,8 +5,7 @@
       "/images/IMG_20190219_1120227.jpg"
     ],
     "kind": "dia-diem",
-    "name": "[Tên địa điểm 1]",
-    "description": "Người Lệ Thủy gọi ngày 2/9 là \"Tết Độc lập\": cả làng đổ ra hai bờ Kiến Giang xem trai bơi, gái đua. Tục đua thuyền có từ mấy trăm năm, xưa mở vào mùa xuân để cầu mưa thuận gió hòa, từ năm 1946 chuyển sang ngày Quốc khánh. Đò bơi của nam vượt 24 km, đò đua của nữ 18 km, nhịp chèo theo tiếng mõ, tiếng sanh. Người hai bờ chạy theo thuyền, vẫy nón, hắt nước tiếp sức, gọi là \"ngoắt nôốc\". Năm 2019, lễ hội được công nhận là Di sản văn hóa phi vật thể quốc gia."
+    "name": "[Tên địa điểm 1]"
   },
   {
     "kind": "dia-diem",
@@ -16,10 +15,12 @@
   {
     "images": [
       "/images/20260902_081529-2.jpg",
-      "/images/20260902_090258.jpg"
+      "/images/20260902_090258.jpg",
+      "/images/20260902_095534.jpg",
+      "/images/20260902_064855.jpg"
     ],
     "kind": "van-hoa",
-    "name": "[Lễ hội / phong tục]",
-    "description": "[Trải nghiệm của bạn: ở đâu, ý nghĩa, điều đáng nhớ.]  ad"
+    "name": "[Lễ hội đua bơi thuyền truyền thống trên sông Kiến Giang, Lệ Thủy, Quảng Bình]",
+    "description": "\"Tết Độc lập\" của người Lệ Thủy: mỗi dịp 2/9, cả làng đổ ra bờ Kiến Giang xem trai bơi, gái đua trên chặng đường dài 18–24 km. Lễ hội có từ mấy trăm năm, là Di sản văn hóa phi vật thể quốc gia từ năm 2019."
   }
 ]
