@@ -172,6 +172,24 @@
           "Kỹ năng quản lý thời gian và công việc",
           "Kỹ năng làm việc nhóm và giải quyết vấn đề"
         ]
+      },
+      {
+        "type": "chuyen-mon",
+        "title": "Ghế massage",
+        "images": [
+          "/images/IMG_0109_Original (1).jpg",
+          "/images/IMG_0042.jpg",
+          "/images/20211120_163357.jpg"
+        ],
+        "year": "2021",
+        "context": "Dự án phát triển các model và tính năng mới cho sản phẩm ghế massage\nThay đổi mẫu mã, chức năng, bổ sung các tính năng IOT phù hợp với nhu cầu mới",
+        "role": "Kỹ sư điện tử, Kỹ sư lập trình nhúng\nThiết kế, phát triển mảng điện tử, lập trình\nPhối hợp với bộ phận cơ khí để hoàn thiện sản phẩm",
+        "result": "Chu kỳ ra sản phẩm mới đều đặn 6 tháng/sản phẩm\nCác sản phẩm đã sãn xuất được kiểm tra cải thiện đúng quy trình ổn định",
+        "tags": [
+          "Kỹ năng thiết kế mạch",
+          "Kỹ năng lập trình, nghiên cứu phát triển",
+          "Kỹ năng làm việc nhóm"
+        ]
       }
     ]
   },
