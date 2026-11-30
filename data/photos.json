@@ -107,5 +107,21 @@
     "title": "Bãi Dài Nha Trang",
     "category": "phong-canh",
     "tall": false
+  },
+  {
+    "images": [
+      "/images/IMG_3029.jpg"
+    ],
+    "title": "Q9",
+    "category": "chan-dung",
+    "tall": false
+  },
+  {
+    "images": [
+      "/images/IMG_20241222_101930-01-1.jpeg"
+    ],
+    "title": "Phan Thiết",
+    "category": "chan-dung",
+    "tall": false
   }
 ]
