@@ -15,7 +15,7 @@
     "title": "[SG chiều muộn]",
     "category": "duong-pho",
     "exif": "[Máy ảnh] · [Ống kính] · f/1.8 · 1/200s · ISO 400",
-    "tall": true
+    "tall": false
   },
   {
     "images": [
@@ -89,6 +89,14 @@
       "/images/IMG_20180710_0806143-01.jpeg"
     ],
     "title": "Bơ Dak Nông",
+    "category": "phong-canh",
+    "tall": false
+  },
+  {
+    "images": [
+      "/images/20260902_081525.jpg"
+    ],
+    "title": "Sông nước Kiến Giang",
     "category": "phong-canh",
     "tall": false
   }
