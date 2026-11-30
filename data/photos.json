@@ -61,5 +61,13 @@
     "title": "Bình Phước",
     "category": "chan-dung",
     "tall": false
+  },
+  {
+    "images": [
+      "/images/IMG_20190506_0514254.jpg"
+    ],
+    "title": "Hoàng hôn ở quê",
+    "category": "phong-canh",
+    "tall": false
   }
 ]
