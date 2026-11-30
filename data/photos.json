@@ -69,5 +69,29 @@
     "title": "Hoàng hôn ở quê",
     "category": "phong-canh",
     "tall": false
+  },
+  {
+    "images": [
+      "/images/IMG_20180523_235003_782.jpg"
+    ],
+    "title": "Biển Nhật Lệ",
+    "category": "phong-canh",
+    "tall": false
+  },
+  {
+    "images": [
+      "/images/IMG_20180523_122927_824.jpg"
+    ],
+    "title": "Hồ Thiên Nga",
+    "category": "phong-canh",
+    "tall": false
+  },
+  {
+    "images": [
+      "/images/FB_IMG_1527611395516.jpg"
+    ],
+    "title": "Đồi Đak Nông",
+    "category": "phong-canh",
+    "tall": false
   }
 ]
