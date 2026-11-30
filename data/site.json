@@ -152,6 +152,26 @@
           "Kỹ năng quản lý lãnh đạo giải quyết vấn đề và ra quyết định",
           "Kỹ năng làm việc liên bộ phận, làm việc với khách hàng"
         ]
+      },
+      {
+        "type": "thuc-te",
+        "title": "Hệ Thống IOT hỗ trợ nuôi tôm chất lượng cao",
+        "images": [
+          "/images/64a67aca0841881fd1504.jpg",
+          "/images/42c37a5108da8884d1cb1.jpg",
+          "/images/5aac420f3084b0dae9955.jpg",
+          "/images/3b87fa6b88e008be51f17.jpg",
+          "/images/42242e9c5c17dc4985062.jpg"
+        ],
+        "year": "2017",
+        "context": "Hệ Thống IOT hỗ trợ nuôi tôm chất lượng cao\nHỗ trợ truy xuất chất lượng nước 24/7 online\nCảnh báo các chỉ số bất thường\nĐiều khiển và giám sát từ xa",
+        "role": "Kỹ sư lập trình nhúng, \nĐo lường các chỉ số chất lượng nước\nGiám sát và điều khiển",
+        "result": "Thực hiện sản phẩm mẫu và thí điểm tại các điểm Cần Giờ, Bến Tre, Bạc Liêu ",
+        "tags": [
+          "Kỹ năng nghiên cứu và phát triển",
+          "Kỹ năng quản lý thời gian và công việc",
+          "Kỹ năng làm việc nhóm và giải quyết vấn đề"
+        ]
       }
     ]
   },
