@@ -247,6 +247,26 @@
           "Làm việc môi trường khó khăn",
           "Training, đào tạo, tổng hợp, báo cáo"
         ]
+      },
+      {
+        "type": "chuyen-mon",
+        "title": "Chuyên viên R&D lĩnh vực năng lượng Global",
+        "images": [
+          "/images/7cd37ebccb374b691226.jpg",
+          "/images/9d902f109a9b1ac5438a.jpg",
+          "/images/2d0c938c2607a659ff16.jpg"
+        ],
+        "year": "2023 -2026",
+        "context": "Chuyên viên RnD thiết kế, Phát triển, chuyển giao sản xuất \nSensor đo lường xăng dầu, năng lượng, pin...\nHệ thống kiểm soát và định vị \nTìm hiểu, phát triển công nghệ mới vào sản phẩm",
+        "role": "Kỹ sư lập trình\nKỹ sư thiết kế\nKỹ sư kiến trúc",
+        "result": "Các sản phẩm, đã và đang hoạt động tốt \nĐa dạng về loại hình, về lĩnh vực, quốc gia và vùng lãnh thổ",
+        "tags": [
+          "Kỹ năng quản lý công việc, quản lý dự án, quản lý thời gian",
+          "Kỹ năng thiết kế, kỹ năng lập trình",
+          "Kỹ năng giao tiếp, làm việc nhóm, báo cáo",
+          "Kỹ năng giải quyết vấn đề",
+          "Kỹ năng nghiên cứu và phát triển"
+        ]
       }
     ]
   },
