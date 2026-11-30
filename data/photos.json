@@ -89,5 +89,13 @@
     "title": "Đồi Đak Nông",
     "category": "phong-canh",
     "tall": false
+  },
+  {
+    "images": [
+      "/images/IMG_20180710_0806143-01.jpeg"
+    ],
+    "title": "Bơ Dak Nông",
+    "category": "phong-canh",
+    "tall": false
   }
 ]
