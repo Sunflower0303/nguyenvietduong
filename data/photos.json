@@ -53,5 +53,13 @@
     "category": "phong-canh",
     "exif": "[Máy ảnh] · [Ống kính] · f/5.6 · 1/320s · ISO 100",
     "tall": false
+  },
+  {
+    "images": [
+      "/images/FB_IMG_1575443801580.jpg"
+    ],
+    "title": "Bình Phước",
+    "category": "chan-dung",
+    "tall": false
   }
 ]
