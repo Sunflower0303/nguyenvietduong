@@ -190,6 +190,26 @@
           "Kỹ năng lập trình, nghiên cứu phát triển",
           "Kỹ năng làm việc nhóm"
         ]
+      },
+      {
+        "type": "thuc-te",
+        "title": "Đo lường chuẩn đoán cho nhà máy Mercedes",
+        "images": [
+          "/images/IMG_20190228_1541362.jpg",
+          "/images/IMG_20190228_1614024.jpg",
+          "/images/IMG_20190228_1540395.jpg"
+        ],
+        "year": "2018",
+        "context": "Chịu trách nhiệm dự án giải pháp đo lường sự rung động của động cơ và chuẩn đoán tình trạng qua đó đưa ra phương án bảo trì sửa chửa kịp thời\nCung cấp giải pháp về đo lường nhiệt độ, áp suất tự động và giám sát online",
+        "role": "Kỹ sư điện tử\nCung cấp giải pháp kỹ thuật và thiết bị\nChịu trách nhiệm kỹ thuật thiết kế, triển khai và training cho Kỹ thuật của khách hàng",
+        "result": "Chuyển giao hoàn thành các hạng mục nhà máy yêu cầu\nHệ thống vận hành tốt, ổn định",
+        "tags": [
+          "Kỹ sư điện tử",
+          "Kỹ năng quản lý dự án",
+          "Kỹ năng nghiên cứu và phát triển",
+          "Kỹ năng thuyết trình, chuyển giao, báo cáo",
+          "Kỹ năng làm việc nhóm và giải quyết tình huống "
+        ]
       }
     ]
   },
