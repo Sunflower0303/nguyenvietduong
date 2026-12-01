@@ -62,7 +62,7 @@
   },
   {
     "images": [
-      "/images/IMG_20180523_235003_782.jpg"
+      "/images/IMG_20160719_083748.jpg"
     ],
     "title": "Biển Nhật Lệ",
     "category": "phong-canh",
@@ -122,6 +122,30 @@
     ],
     "title": "Phan Thiết",
     "category": "chan-dung",
+    "tall": false
+  },
+  {
+    "images": [
+      "/images/18739938_1085926638217463_4048448246805078074_n.jpg"
+    ],
+    "title": "Xe đạp Tour",
+    "category": "chan-dung",
+    "tall": false
+  },
+  {
+    "images": [
+      "/images/IMG_20160708_180421.jpg"
+    ],
+    "title": "Chiều quê",
+    "category": "phong-canh",
+    "tall": false
+  },
+  {
+    "images": [
+      "/images/DSC02930.JPG"
+    ],
+    "title": "An Giang",
+    "category": "phong-canh",
     "tall": false
   }
 ]
